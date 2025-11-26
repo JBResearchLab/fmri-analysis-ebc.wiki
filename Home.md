@@ -1,0 +1,1 @@
+This fMRI pipeline is forked from the main repository which also includes a wiki describing the scripts and provides general guidance notes. Please review the wiki documentation here: [https://github.com/hrichardsonlab/fmri-analysis/wiki](https://github.com/hrichardsonlab/fmri-analysis/wiki)
